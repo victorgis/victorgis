@@ -20,7 +20,7 @@ I build useful digital products at the intersection of **AI, mobile/web engineer
 ## What I Build
 
 - Cross-platform mobile apps (React Native, Expo)
-- Full-stack web apps (React, Vue, Next.js, Node.js)
+- Full-stack web apps (React, Vue, Angular.js, Node.js)
 - GIS and remote sensing solutions (ArcGIS, QGIS, GeoServer)
 - AI-assisted products and workflows
 
